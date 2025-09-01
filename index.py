@@ -12,11 +12,11 @@ mapping = {
             "created_at": {"type": "date"},
             "is_antisemitic": {"type": "integer"},
             "sentiment": {"type": "keyword"},         # מראש
-            "weapons": {"type": "keyword"},           # מראש
-            "weapons_count": {"type": "integer"}      # מראש
+            "weapons": {"type": "keyword"},           #מראש
         }
     }
 }
+
 
 # יצירה של האינגקס
 if not es.indices.exists(index=index_name):
